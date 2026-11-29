@@ -1,8 +1,12 @@
 # bullshitter
 
-An [Agent Skill](https://agentskills.io/) for checking pitches in YouTube videos, Shorts, Reels and other social posts. Give your assistant a link and ask: **“Is this creator's $6K/month claim legit?”** You'll get a short summary, a verdict, and the timestamps or sources behind it.
+Some guy on YouTube says he made $10K last month with a faceless channel. For $49, he’ll show you how.
 
-The skill checks two separate questions: did the creator get the result, and does the evidence support the promise they're making to you?
+**Before you buy the course: is he bullshitting you?**
+
+Drop the link into your AI assistant. `bullshitter` checks what the creator said, what they actually showed, and what they want you to buy. Even if the $10K is real, that still leaves the $49 question: what makes him think *you’ll* earn it?
+
+It’s an [Agent Skill](https://agentskills.io/) for YouTube videos, Shorts, Reels and other social posts. You get a short summary, a verdict, and the timestamps or sources behind it.
 
 The instructions are plain Markdown and work with any AI provider, including Anthropic (Claude), OpenAI (the provider behind Codex and ChatGPT), and models you run locally. Automatic skill discovery and access to videos depend on the **app** you use. In a chat without skill support, paste the [instructions](skills/bullshitter/SKILL.md) along with the transcript or screenshots you want checked.
 
